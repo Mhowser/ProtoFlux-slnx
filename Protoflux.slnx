@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="ProtoFlux.Core.TestNodes/ProtoFlux.Core.TestNodes.csproj" />
+  <Project Path="ProtoFlux.Core.Tests/ProtoFlux.Core.Tests.csproj" />
+  <Project Path="ProtoFlux.Core/ProtoFlux.Core.csproj">
+    <BuildDependency Project="Weavers/Weavers.csproj" />
+  </Project>
+  <Project Path="ProtoFlux.Workbench/ProtoFlux.Workbench.csproj" />
+  <Project Path="Weavers/Weavers.csproj" />
+</Solution>
